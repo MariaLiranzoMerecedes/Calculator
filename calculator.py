@@ -1,12 +1,13 @@
+#Titulo
 print("Welcome to Global Dimention, try you money value here.") 
 
-
+#Estructura de la Funcion
 def exchange_money(budget, exchange_rate):
     return budget / exchange_rate
 
 budget = 30
 
-
+#Funcionamiento
 print("Japón (Yenes):", exchange_money(budget, 0.0075))
 print("Brasil (Reales):", exchange_money(budget, 0.20))
 print("Corea del Sur (Won):", exchange_money(budget, 0.00075))
